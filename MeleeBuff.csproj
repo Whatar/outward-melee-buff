@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>MeleeBuff</AssemblyName>
+    <RootNamespace>MeleeBuff</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <!-- Set this to your Outward install folder before building, e.g.:
+         dotnet build -c Release -p:OutwardDir="C:\Games\Outward" -->
+    <OutwardDir Condition="'$(OutwardDir)' == ''">C:\Games\Outward</OutwardDir>
+    <!-- Optional: if BepInEx is managed by Thunderstore profile, point here.
+         Example:
+         C:\Users\<you>\AppData\Roaming\Thunderstore Mod Manager\DataFolder\Outward\profiles\Default -->
+    <BepInExDir Condition="'$(BepInExDir)' == ''">$(OutwardDir)</BepInExDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="2.3.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(BepInExDir)\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(OutwardDir)\Outward_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Base types for Character / networking (e.g. PunBehaviour); required to compile against game types. -->
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>$(OutwardDir)\Outward_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(OutwardDir)\Outward_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(OutwardDir)\Outward_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,35 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Blade (unchanged) -->
+  <polygon points="64,10 54,90 64,118 74,90" fill="#111"/>
+  <polygon points="64,10 60,90 64,110 68,90" fill="#333"/>
+
+  <!-- Fuller (unchanged) -->
+  <rect x="62" y="25" width="4" height="60" fill="#222"/>
+
+  <!-- Crossguard (unchanged) -->
+  <rect x="40" y="85" width="48" height="6" fill="#111"/>
+
+  <!-- Handle group rotated 180° and lowered -->
+  <g transform="rotate(180 64 102)">
+
+    <!-- Grip -->
+    <rect x="60" y="94" width="8" height="20" rx="2" fill="#222"/>
+    <g stroke="#444" stroke-width="1.5">
+      <line x1="60" y1="98" x2="68" y2="98"/>
+      <line x1="60" y1="102" x2="68" y2="102"/>
+      <line x1="60" y1="106" x2="68" y2="106"/>
+      <line x1="60" y1="110" x2="68" y2="110"/>
+    </g>
+
+    <!-- Pommel -->
+    <circle cx="64" cy="92" r="4" fill="#111"/>
+    <circle cx="64" cy="92" r="1.5" fill="#555"/>
+
+  </g>
+
+  <!-- Blade base below handle (trimmed) -->
+  <polygon points="64,110 61,118 64,118 67,118" fill="#111"/>
+  <polygon points="64,110 62,116 64,118 66,116" fill="#333"/>
+
+</svg>

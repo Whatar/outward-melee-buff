@@ -1,0 +1,7 @@
+{
+  "name": "MeleeBuff",
+  "version_number": "2.2.4",
+  "website_url": "https://outward.fandom.com/wiki/Rage",
+  "description": "Rage: +100% weapon BuildDamage; +1 HP/s; clear burnt (grey) max HP on Rage start; +25% stam; mana forced to 0.",
+  "dependencies": ["BepInEx-BepInExPack_Outward-5.4.19"]
+}
